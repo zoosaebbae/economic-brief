@@ -1,101 +1,101 @@
 {
   "finance": [
     {
-      "headline": "연기금이 727억 사들였다…AI 냉각·로봇으로 날아오른 이곳",
-      "summary": "연기금이 727억 사들였다…AI 냉각·로봇으로 날아오른 이곳",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202611274928i"
+      "headline": "NH농협은행, 기업뱅킹에 AI 에이전트 도입",
+      "summary": "(서울=연합뉴스) 채새롬 기자 = NH농협은행은 기업 고객의 업무 편의성을 높이기 위해 은행권 최초로 기업뱅킹에 생성형 인공지능(AI) 기반의 ...",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261130074500002"
     },
     {
-      "headline": "PER 3배의 반도체… \"메모리 사이클은 더 가파르고 더 길다\" [2027년 대전망]",
-      "summary": "PER 3배의 반도체… \"메모리 사이클은 더 가파르고 더 길다\" [2027년 대전망]",
+      "headline": "마이크론 이익 전망 -0.41%…\"AI 밸류체인 첫 균열\"",
+      "summary": "마이크론 이익 전망 -0.41%…\"AI 밸류체인 첫 균열\"",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202611274833i"
+      "url": "https://www.hankyung.com/article/202611308322i"
     }
   ],
   "securities": [
     {
-      "headline": "\"증안펀드 40조까지 확대 가능…이르면 12월 1∼2조 투입\"",
-      "summary": "\"증안펀드 40조까지 확대 가능…이르면 12월 1∼2조 투입\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112965247"
+      "headline": "내달부터 고난도 ELS 원금손실 위험 구간 근접시 알림 발송",
+      "summary": "(서울=연합뉴스) 김지연 기자 = 다음 달부터 고난도 주가연계증권(ELS)의 기초자산 가격이 원금손실 가능 구간에 가까워지면 투자자에게 사전 알...",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261130069400002"
     },
     {
-      "headline": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
-      "summary": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112964327"
+      "headline": "김민석 \"초과세수로 국민배당·K-보너스 활용 등 검토해야\"",
+      "summary": "(서울=연합뉴스) 오규진 기자 = 더불어민주당 김민석 대표는 30일 반도체 호황으로 거둔 초과세수와 관련, \"실질소득이 줄고 내수가 어려울 땐 ...",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261130079400001"
     }
   ],
   "realestate": [
     {
-      "headline": "\"새 아파트에 4억까지 받는다고?\"…집주인들 조용히 웃는 동네 [이슬기의 새집다오]",
-      "summary": "\"새 아파트에 4억까지 받는다고?\"…집주인들 조용히 웃는 동네 [이슬기의 새집다오]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112738476"
+      "headline": "성동구, 금호16구역 재개발 착공…\"정비구역 지정 후 19년만\"",
+      "summary": "(서울=연합뉴스) 정준영 기자 = 서울 성동구(구청장 유보화)는 지난 25일 금호16구역 주택재개발정비사업의 착공신고를 수리했다고 30일 밝혔다...",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261130084200004"
     },
     {
-      "headline": "\"부동산 팔아 선박 산다\"...약세장 속 급등한 해운주",
-      "summary": "\"부동산 팔아 선박 산다\"...약세장 속 급등한 해운주",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202611296530i"
+      "headline": "중구, 남산타운 리모델링조합 인가로 '적극행정' 행안부장관상",
+      "summary": "(서울=연합뉴스) 정준영 기자 = 서울 중구(구청장 김길성)는 남산타운 아파트 리모델링의 걸림돌이던 조합설립 문제를 전국 최초의 '조건부 인가'...",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261130076900004"
     }
   ],
   "global": [
     {
-      "headline": "\"주식 더 담고 현금 줄여라\"… 자산배분 키워드는 '한국·미국·인프라'[2027년 대전망]",
-      "summary": "\"주식 더 담고 현금 줄여라\"… 자산배분 키워드는 '한국·미국·인프라'[2027년 대전망]",
+      "headline": "\"반값 할인에 이성 잃었다\"…나이키 매장 '쑥대밭'",
+      "summary": "\"반값 할인에 이성 잃었다\"…나이키 매장 '쑥대밭'",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202611273951i"
+      "url": "https://www.hankyung.com/article/2026112974237"
     },
     {
-      "headline": "K-뷰티 5천만달러 이상 수출기업 10년 새 4배로 늘어",
-      "summary": "(서울=연합뉴스) 신창용 기자 = 연간 5천만달러 이상을 수출하는 K-뷰티 기업이 10년 새 4배 가까이 늘고 중화권에 쏠려 있던 수출 시장도 ...",
+      "headline": "한은 \"반도체 호황 국내파급 제한적…미국 수요 꺾이면 큰 충격\"",
+      "summary": "(서울=연합뉴스) 한지훈 기자 = 최근 우리나라 반도체 호황이 일부 국가와 품목에 의존하고 있고 국내 성과도 특정 산업과 기업에 집중돼 있다는 ...",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261129017700003"
+      "url": "https://www.yna.co.kr/view/AKR20261130080800002"
     }
   ],
   "rates": [
     {
-      "headline": "\"금리 오르면 이자부담 가구 소비 위축…내수 회복 지연 우려\"",
-      "summary": "(서울=연합뉴스) 이도흔 기자 = 현대경제연구원은 금리 상승으로 이자비용이 늘어나면 대출이자 부담이 큰 가구를 중심으로 민간 소비 회복이 지연될...",
+      "headline": "국고채 금리 대체로 하락…3년물 장중 연 3.680%",
+      "summary": "(서울=연합뉴스) 30일 국고채 금리가 대체로 하락하고 있다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261128052000002"
+      "url": "https://www.yna.co.kr/view/AKR20261130084700008"
     },
     {
-      "headline": "택시·수도·가스·종량제봉투까지 요금 줄줄이 오른다",
-      "summary": "(전국종합=연합뉴스) 중동발 물가 불안과 경기 부진 등으로 한동안 인상을 억제해왔던 지방 공공요금이 연말에 줄줄이 오른다.",
+      "headline": "속초시, 강원도 물가안정 평가 1위…최우수 기관 선정",
+      "summary": "(속초=연합뉴스) 류호준 기자 = 강원 속초시는 강원특별자치도 주관 '2026년 시군 물가안정 관리실적 평가'에서 도내 18개 시군 가운데 1위...",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261127117500054"
+      "url": "https://www.yna.co.kr/view/AKR20261130055600062"
     }
   ],
   "employment": [
     {
-      "headline": "채용형 인턴 '계약 종료' 구두 통보한 강원랜드…부당해고 판결",
-      "summary": "(서울=연합뉴스) 이영섭 기자 = 채용형 인턴으로 뽑은 직원에게 구두로 계약 종료를 알린 강원랜드의 조처는 부당해고라는 판결이 나왔다.",
+      "headline": "대구시, 내년 노인 일자리 참여자 4만7천407명 모집",
+      "summary": "(대구=연합뉴스) 이강일 기자 = 대구시는 지역 어르신들의 활기차고 건강한 노후 생활을 지원하기 위해 내년 노인 일자리 및 사회활동 지원 사업 ...",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261127164700004"
+      "url": "https://www.yna.co.kr/view/AKR20261130080100053"
     },
     {
-      "headline": "토익 부정행위 걸려도 채용기업은 모른다?…사후 통보제도 없어",
-      "summary": "(서울=연합뉴스) 조현영 기자 = 토익(TOEIC)이나 텝스(TEPS) 등 공인어학시험에서 성적 발표 이후 부정행위가 적발되더라도, 이 사실이 ...",
+      "headline": "원주시, 일자리 창출 추진단 가동…공공·민간 일자리 확대",
+      "summary": "(원주=연합뉴스) 임보연 기자 = 강원 원주시가 시민 생활과 밀접한 공공일자리를 늘리고 지역 기업과 연계한 민간일자리 창출에 나섰다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261127158500004"
+      "url": "https://www.yna.co.kr/view/AKR20261130080400062"
     }
   ],
   "policy": [
     {
-      "headline": "시장상황점검회의 개최",
-      "summary": "시장상황점검회의 개최",
+      "headline": "'26.10월 국세수입 동향",
+      "summary": "'26.10월 국세수입 동향",
       "source": "기획재정부",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080084"
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080086"
     },
     {
-      "headline": "「한중일 및 아세안+3 재무차관 및 중앙은행 부총재 회의」 참석 및 주요인사 면담 결과",
-      "summary": "「한중일 및 아세안+3 재무차관 및 중앙은행 부총재 회의」 참석 및 주요인사 면담 결과",
+      "headline": "'26.10월 산업활동동향 및 평가",
+      "summary": "'26.10월 산업활동동향 및 평가",
       "source": "기획재정부",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080066"
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080090"
     }
   ],
-  "updated_at": "2026년 11월 29일 11:46 기준"
+  "updated_at": "2026년 11월 30일 12:06 기준"
 }
