@@ -1,101 +1,101 @@
 {
   "finance": [
     {
-      "headline": "NH농협은행, 기업뱅킹에 AI 에이전트 도입",
-      "summary": "(서울=연합뉴스) 채새롬 기자 = NH농협은행은 기업 고객의 업무 편의성을 높이기 위해 은행권 최초로 기업뱅킹에 생성형 인공지능(AI) 기반의 ...",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261130074500002"
+      "headline": "분명히 오를 줄 알았는데…외국인 따라 샀다가 '망연자실'",
+      "summary": "분명히 오를 줄 알았는데…외국인 따라 샀다가 '망연자실'",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120126691"
     },
     {
-      "headline": "마이크론 이익 전망 -0.41%…\"AI 밸류체인 첫 균열\"",
-      "summary": "마이크론 이익 전망 -0.41%…\"AI 밸류체인 첫 균열\"",
+      "headline": "양자컴 해킹 공포에 보안 칩 ICTK 급등",
+      "summary": "양자컴 해킹 공포에 보안 칩 ICTK 급등",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202611308322i"
+      "url": "https://www.hankyung.com/article/2026120126671"
     }
   ],
   "securities": [
     {
-      "headline": "내달부터 고난도 ELS 원금손실 위험 구간 근접시 알림 발송",
-      "summary": "(서울=연합뉴스) 김지연 기자 = 다음 달부터 고난도 주가연계증권(ELS)의 기초자산 가격이 원금손실 가능 구간에 가까워지면 투자자에게 사전 알...",
+      "headline": "씨메스로보틱스, 100억원 제3자배정 유상증자",
+      "summary": "(서울=연합뉴스) 코스닥 상장사 씨메스로보틱스[475400]는 운영자금 등 약 100억원을 조달하고자 제3자배정 유상증자를 결정했다고 1일 공시...",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261130069400002"
+      "url": "https://www.yna.co.kr/view/AKR20261201175600008"
     },
     {
-      "headline": "김민석 \"초과세수로 국민배당·K-보너스 활용 등 검토해야\"",
-      "summary": "(서울=연합뉴스) 오규진 기자 = 더불어민주당 김민석 대표는 30일 반도체 호황으로 거둔 초과세수와 관련, \"실질소득이 줄고 내수가 어려울 땐 ...",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261130079400001"
+      "headline": "[단독] 거래소, 코스닥 저PBR 종목 승강제 부실기업 포함 검토",
+      "summary": "[단독] 거래소, 코스닥 저PBR 종목 승강제 부실기업 포함 검토",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120126631"
     }
   ],
   "realestate": [
     {
-      "headline": "성동구, 금호16구역 재개발 착공…\"정비구역 지정 후 19년만\"",
-      "summary": "(서울=연합뉴스) 정준영 기자 = 서울 성동구(구청장 유보화)는 지난 25일 금호16구역 주택재개발정비사업의 착공신고를 수리했다고 30일 밝혔다...",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261130084200004"
+      "headline": "집·자산 있어도 입주…은퇴자마을, 내년 3월 문 연다",
+      "summary": "집·자산 있어도 입주…은퇴자마을, 내년 3월 문 연다",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120124951"
     },
     {
-      "headline": "중구, 남산타운 리모델링조합 인가로 '적극행정' 행안부장관상",
-      "summary": "(서울=연합뉴스) 정준영 기자 = 서울 중구(구청장 김길성)는 남산타운 아파트 리모델링의 걸림돌이던 조합설립 문제를 전국 최초의 '조건부 인가'...",
+      "headline": "내년 부동산개발시장은 '먹구름'…\"수요자 규제 완화 시급\"",
+      "summary": "(서울=연합뉴스) 서미숙 기자 = 부동산개발업계는 내년도 대부분 개발사업의 여건이 악화하며 어려움을 겪을 것으로 예상했다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261130076900004"
+      "url": "https://www.yna.co.kr/view/AKR20261201161700003"
     }
   ],
   "global": [
     {
-      "headline": "\"반값 할인에 이성 잃었다\"…나이키 매장 '쑥대밭'",
-      "summary": "\"반값 할인에 이성 잃었다\"…나이키 매장 '쑥대밭'",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026112974237"
+      "headline": "K-뷰티 수출 지원 AI 플랫폼 개통…22개국 규제·절차 한눈에",
+      "summary": "(서울=연합뉴스) 김영신 기자 = 보건복지부는 국내 화장품 기업이 국가별 수출절차와 규제 정보를 한곳에서 확인할 수 있는 인공지능(AI) 기반 ...",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261201157600530"
     },
     {
-      "headline": "한은 \"반도체 호황 국내파급 제한적…미국 수요 꺾이면 큰 충격\"",
-      "summary": "(서울=연합뉴스) 한지훈 기자 = 최근 우리나라 반도체 호황이 일부 국가와 품목에 의존하고 있고 국내 성과도 특정 산업과 기업에 집중돼 있다는 ...",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261130080800002"
+      "headline": "임상시험도 안 했는데 기업가치 500억달러…AI 신약 거품론",
+      "summary": "임상시험도 안 했는데 기업가치 500억달러…AI 신약 거품론",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612011933i"
     }
   ],
   "rates": [
     {
-      "headline": "국고채 금리 대체로 하락…3년물 장중 연 3.680%",
-      "summary": "(서울=연합뉴스) 30일 국고채 금리가 대체로 하락하고 있다.",
+      "headline": "증시 상승 속 국고채 금리 일제히 올라…3년물 연 3.693%(종합)",
+      "summary": "(서울=연합뉴스) 고은지 기자 = 증시 상승세와 연동해 국고채 금리가 1일 일제히 올랐다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261130084700008"
+      "url": "https://www.yna.co.kr/view/AKR20261201159351008"
     },
     {
-      "headline": "속초시, 강원도 물가안정 평가 1위…최우수 기관 선정",
-      "summary": "(속초=연합뉴스) 류호준 기자 = 강원 속초시는 강원특별자치도 주관 '2026년 시군 물가안정 관리실적 평가'에서 도내 18개 시군 가운데 1위...",
+      "headline": "국고채 금리 일제히 상승…3년물 연 3.693%",
+      "summary": "(서울=연합뉴스) 1일 국고채 금리가 일제히 상승했다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261130055600062"
+      "url": "https://www.yna.co.kr/view/AKR20261201159300008"
     }
   ],
   "employment": [
     {
-      "headline": "대구시, 내년 노인 일자리 참여자 4만7천407명 모집",
-      "summary": "(대구=연합뉴스) 이강일 기자 = 대구시는 지역 어르신들의 활기차고 건강한 노후 생활을 지원하기 위해 내년 노인 일자리 및 사회활동 지원 사업 ...",
+      "headline": "전주시, 내년 노인일자리 1만3천800여명 모집…8일부터 신청",
+      "summary": "(전주=연합뉴스) 홍인철 기자 = 전북 전주시는 노인들의 건강한 노후생활과 소득 보충을 위해 위해 '2027년 노인일자리 및 사회활동 지원사업'...",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261130080100053"
+      "url": "https://www.yna.co.kr/view/AKR20261201172400055"
     },
     {
-      "headline": "원주시, 일자리 창출 추진단 가동…공공·민간 일자리 확대",
-      "summary": "(원주=연합뉴스) 임보연 기자 = 강원 원주시가 시민 생활과 밀접한 공공일자리를 늘리고 지역 기업과 연계한 민간일자리 창출에 나섰다.",
+      "headline": "\"강원 주력산업 성장, 청년 유입·일자리 창출로 이어져야\"",
+      "summary": "(춘천=연합뉴스) 이상학 기자 = 강원지역 경제의 지속 가능한 성장을 위해서는 주력산업 육성뿐 아니라 산업 성장의 성과를 양질의 일자리 창출과 ...",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261130080400062"
+      "url": "https://www.yna.co.kr/view/AKR20261201172500062"
     }
   ],
   "policy": [
     {
-      "headline": "'26.10월 국세수입 동향",
-      "summary": "'26.10월 국세수입 동향",
+      "headline": "한일 양자간 통화스왑 연장 계약 체결",
+      "summary": "한일 양자간 통화스왑 연장 계약 체결",
       "source": "기획재정부",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080086"
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080102"
     },
     {
-      "headline": "'26.10월 산업활동동향 및 평가",
-      "summary": "'26.10월 산업활동동향 및 평가",
+      "headline": "2026 세제개편안 재경위 전체회의 통과",
+      "summary": "2026 세제개편안 재경위 전체회의 통과",
       "source": "기획재정부",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080090"
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080101"
     }
   ],
-  "updated_at": "2026년 11월 30일 12:06 기준"
+  "updated_at": "2026년 12월 01일 19:21 기준"
 }
