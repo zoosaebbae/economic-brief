@@ -1,30 +1,30 @@
 {
   "finance": [
     {
-      "headline": "'즉시연금' 분쟁 마무리…생보사 370억 보상·300억 기금조성",
-      "summary": "(서울=연합뉴스) 강수련 기자 = 생명보험사의 '즉시연금보험' 분쟁이 소비자에게 370억원을 자율적으로 돌려주고, 상생기금 300억원을 조성하는...",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204169200002"
-    },
-    {
       "headline": "연말 쇼핑 시즌 시작…증권사들 \"쇼피파이·BGF리테일 주목\"",
       "summary": "연말 쇼핑 시즌 시작…증권사들 \"쇼피파이·BGF리테일 주목\"",
       "source": "한국경제",
       "url": "https://www.hankyung.com/article/202612040654i"
+    },
+    {
+      "headline": "\"35살은 왜 지원 안 해줘요\"…청년 혜택에 분통 터진 이유 [김익환의 부처 핸즈업]",
+      "summary": "\"35살은 왜 지원 안 해줘요\"…청년 혜택에 분통 터진 이유 [김익환의 부처 핸즈업]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612051169i"
     }
   ],
   "securities": [
     {
-      "headline": "서울전자통신, 151억원 제3자 배정 유상증자",
-      "summary": "(서울=연합뉴스) 코스닥 상장사 서울전자통신[027040]은 운영자금 등 약 151억원을 조달하고자 제3자배정 유상증자를 결정했다고 4일 공시했...",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204161200008"
+      "headline": "엔비디아 7.8% 급락…오픈AI 매출 우려까지 덮쳐 [뉴욕증시 브리핑]",
+      "summary": "엔비디아 7.8% 급락…오픈AI 매출 우려까지 덮쳐 [뉴욕증시 브리핑]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120509717"
     },
     {
-      "headline": "오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카",
-      "summary": "오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카",
+      "headline": "엔비디아 7% 급락…오픈AI 성장 둔화 우려에 뉴욕증시 출렁[월가 업&다운]",
+      "summary": "엔비디아 7% 급락…오픈AI 성장 둔화 우려에 뉴욕증시 출렁[월가 업&다운]",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120405841"
+      "url": "https://www.hankyung.com/article/202612040894i"
     }
   ],
   "realestate": [
@@ -35,52 +35,52 @@
       "url": "https://www.hankyung.com/article/202612036404i"
     },
     {
-      "headline": "디에이치 반포124 분양가 평당 9천768만원…분상제 역대 최고",
-      "summary": "(세종=연합뉴스) 오진송 기자 = 서울 서초구 반포주공1단지 1·2·4주구를 재건축하는 '디에이치 반포124'의 일반분양가가 3.3㎡당 9천76...",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204152700003"
+      "headline": "\"내 생애 재건축 될까 했는데\"…집주인들 표정부터 바뀐 동네 [이슬기의 새집다오]",
+      "summary": "\"내 생애 재건축 될까 했는데\"…집주인들 표정부터 바뀐 동네 [이슬기의 새집다오]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026120377776"
     }
   ],
   "global": [
     {
-      "headline": "\"한국보다 5배나 싸다고?\"…배 타고 일본 몰려가더니 결국",
-      "summary": "\"한국보다 5배나 싸다고?\"…배 타고 일본 몰려가더니 결국",
+      "headline": "비트코인 '7000만원 붕괴' 뜻밖의 이유 보니…'섬뜩한 경고'",
+      "summary": "비트코인 '7000만원 붕괴' 뜻밖의 이유 보니…'섬뜩한 경고'",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026120486357"
+      "url": "https://www.hankyung.com/article/2026120406011"
     },
     {
-      "headline": "도쿄 여행서 술 한잔했다가…귀국 후 '날벼락' 맞은 관광객들 [도쿄나우]",
-      "summary": "도쿄 여행서 술 한잔했다가…귀국 후 '날벼락' 맞은 관광객들 [도쿄나우]",
+      "headline": "흔들리는 아마존의 클라우드 제국…AI 시대에도 1위 지킬까[김인엽의 AI프런티어]",
+      "summary": "흔들리는 아마존의 클라우드 제국…AI 시대에도 1위 지킬까[김인엽의 AI프런티어]",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612037686i"
+      "url": "https://www.hankyung.com/article/202612040060i"
     }
   ],
   "rates": [
     {
-      "headline": "국고채 금리 하락 전환…코스피 급락속 위험회피(종합)",
-      "summary": "(서울=연합뉴스) 강수지 기자 = 4일 국고채 금리는 하락 마감했다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204140651008"
+      "headline": "美 금리 결정에 '네마녀의 날'까지..증시 반등 가를 10일[다음주 주요변수 미리보기]",
+      "summary": "美 금리 결정에 '네마녀의 날'까지..증시 반등 가를 10일[다음주 주요변수 미리보기]",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612040847i"
     },
     {
-      "headline": "국고채 금리 일제히 하락…3년물 연 3.741%",
-      "summary": "(서울=연합뉴스) 4일 국고채 금리가 일제히 하락했다.",
+      "headline": "[다음주 경제] 경상흑자 신기록 이어갈까…미국 또 금리 올리나",
+      "summary": "(세종=연합뉴스) 이세원 한지훈 강수련 기자 = 다음 주(7∼11일)에는 반도체 수출 호조에 힘입어 사상 최대 행진을 이어온 경상수지 흑자가 또...",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204140600008"
+      "url": "https://www.yna.co.kr/view/AKR20261205016000002"
     }
   ],
   "employment": [
+    {
+      "headline": "용인시, 민선9기 일자리 창출 목표 10만2천개…8기보다 7천개↑",
+      "summary": "(용인=연합뉴스) 김광호 기자 = 경기 용인시는 민선 9기 일자리 창출 목표를 10만 2천개로 설정했다고 5일 밝혔다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261204044800061"
+    },
     {
       "headline": "청년 지역 일자리 해법 찾는다…노동장관, 부산서 타운홀미팅",
       "summary": "(서울=연합뉴스) 옥성구 기자 = 김영훈 고용노동부 장관이 4일 부산을 찾아 지역 특화 산업과 연계한 청년 일자리 해법을 모색했다.",
       "source": "연합뉴스",
       "url": "https://www.yna.co.kr/view/AKR20261204064600530"
-    },
-    {
-      "headline": "UNIST, 울산 중소기업 기술개발·사업화 지원…AI 활용",
-      "summary": "(울산=연합뉴스) 김용태 기자 = 울산과학기술원(UNIST)은 울산시 지원을 받아 울산경제일자리진흥원과 함께 지역 10개 중소기업의 기술 개발과...",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261204113600057"
     }
   ],
   "policy": [
@@ -97,5 +97,5 @@
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080143"
     }
   ],
-  "updated_at": "2026년 12월 04일 19:54 기준"
+  "updated_at": "2026년 12월 05일 12:18 기준"
 }
