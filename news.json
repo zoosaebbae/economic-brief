@@ -1,101 +1,101 @@
 {
   "finance": [
     {
-      "headline": "美민주 대승에도 AI 성장은 지속 [한경 프리미엄9 TODAY]",
-      "summary": "美민주 대승에도 AI 성장은 지속 [한경 프리미엄9 TODAY]",
+      "headline": "한화갤러리아, '파이브가이즈' 운영사 매각에 장중 12% 급등",
+      "summary": "한화갤러리아, '파이브가이즈' 운영사 매각에 장중 12% 급등",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121026911"
+      "url": "https://www.hankyung.com/article/202612114874i"
     },
     {
-      "headline": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 10일)",
-      "summary": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 10일)",
+      "headline": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 11일)",
+      "summary": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 11일)",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612102299i"
+      "url": "https://www.hankyung.com/article/202612114863i"
     }
   ],
   "securities": [
     {
-      "headline": "빅스텝 피하고 엔비디아 악재 일단락…코스피 상승",
-      "summary": "빅스텝 피하고 엔비디아 악재 일단락…코스피 상승",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121027131"
+      "headline": "폴라리스우노 \"TS트릴리온 주식 305억원어치 취득…지분율 51%\"",
+      "summary": "(서울=연합뉴스) 코스닥 상장사 폴라리스우노[114630]는 기타 화학제품 제조업 업체 TS트릴리온의 주식 535만8천941주를 약 305억원에...",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211166200008"
     },
     {
-      "headline": "자본시장대전환위, 여당과 증시 개혁 입법 협력 논의",
-      "summary": "(서울=연합뉴스) 김지연 기자 = 자본시장 대전환위원회는 10일 더불어민주당 K-자본시장 특별위원회와 만나 자본시장 개혁을 위한 입법 지원 방안...",
+      "headline": "TS트릴리온, 150억원 유상증자…우노머티리얼즈에 제3자배정",
+      "summary": "(서울=연합뉴스) 코스닥 상장사 TS트릴리온[317240]은 타법인증권취득자금 등 약 150억원을 조달하고자 제3자배정 유상증자를 결정했다고 1...",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210175800002"
+      "url": "https://www.yna.co.kr/view/AKR20261211166300008"
     }
   ],
   "realestate": [
     {
-      "headline": "민간 미분양 매입가격, 착공 빠르면 올라간다",
-      "summary": "민간 미분양 매입가격, 착공 빠르면 올라간다",
+      "headline": "하안주공 시공사 속속 확정…新 주거벨트로",
+      "summary": "하안주공 시공사 속속 확정…新 주거벨트로",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121026041"
+      "url": "https://www.hankyung.com/article/2026121149651"
     },
     {
-      "headline": "주거 플랫폼 '홈닉' 도입…2년 새 25개 건설사로",
-      "summary": "주거 플랫폼 '홈닉' 도입…2년 새 25개 건설사로",
+      "headline": "'한강변 대어' 잠실 장미, 재건축 시공사 찾는다…현대건설도 출사표",
+      "summary": "'한강변 대어' 잠실 장미, 재건축 시공사 찾는다…현대건설도 출사표",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121026031"
+      "url": "https://www.hankyung.com/article/2026121145536"
     }
   ],
   "global": [
     {
-      "headline": "美 내년 최소 2회 금리인상…'동시다발 긴축'의 시대로",
-      "summary": "美 내년 최소 2회 금리인상…'동시다발 긴축'의 시대로",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121028421"
+      "headline": "강유정 \"한중FTA 후속 협상 타결로 中 현지 해외관광 사업 열려\"",
+      "summary": "(서울=연합뉴스) 이상서 기자 = 강유정 문화체육관광부 장관 후보자는 11일 한중 자유무역협정(FTA) 후속 협상 타결로 인한 중국 관광 시장 ...",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261211163200030"
     },
     {
-      "headline": "中, HBM 개발 차질…빨라야 2년 뒤 양산",
-      "summary": "中, HBM 개발 차질…빨라야 2년 뒤 양산",
+      "headline": "머스크 \"데이터센터 부채 위기 이미 왔다\"…AI 생태계 위축 경고",
+      "summary": "머스크 \"데이터센터 부채 위기 이미 왔다\"…AI 생태계 위축 경고",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121026551"
+      "url": "https://www.hankyung.com/article/2026121151071"
     }
   ],
   "rates": [
     {
-      "headline": "국고채 금리 대체로 상승…FOMC 결과·코스피 상승 소화(종합)",
-      "summary": "(서울=연합뉴스) 강수지 기자 = 10일 국고채 금리 대체로 상승했다.",
+      "headline": "최태원 금리 인상 질문에 신현송 \"집무실에 호미 뒀다\"(종합)",
+      "summary": "(서울=연합뉴스) 한지훈 기자 = \"통화정책을 펴는 데 있어 결기를 단단하게 다지기 위해 집무실에 호미를 한자루 갖다 놨다\"",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210165651008"
+      "url": "https://www.yna.co.kr/view/AKR20261211142800002"
     },
     {
-      "headline": "국고채 금리 대체로 상승 …3년물 연 3.628%",
-      "summary": "(서울=연합뉴스) 10일 국고채 금리가 대체로 상승 했다.",
+      "headline": "국고채 금리 위험회피 속 하락…AI 투자 불안에 증시 급락(종합)",
+      "summary": "(서울=연합뉴스) 강수지 기자 = 11일 국고채 금리가 위험회피 분위기에 일제히 하락했다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210165600008"
+      "url": "https://www.yna.co.kr/view/AKR20261211142451008"
     }
   ],
   "employment": [
     {
-      "headline": "국가공무원 7급 695명 최종 합격…평균 연령 28.6세",
-      "summary": "(서울=연합뉴스) 홍지인 기자 = 인사혁신처는 2026년도 국가공무원 7급 공개경쟁 채용시험에 695명이 최종 합격했다고 10일 밝혔다.",
+      "headline": "강원랜드, 올해 2차 신입직원 50명 공개채용",
+      "summary": "(정선=연합뉴스) 박영서 기자 = 강원랜드가 2026년 2차 신입직원 공개채용에 나선다고 11일 밝혔다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261210111800001"
+      "url": "https://www.yna.co.kr/view/AKR20261211153300062"
     },
     {
-      "headline": "'채용과정서 AI에 어디까지 맡길까'…정부, 시민 100명과 논의",
-      "summary": "(서울=연합뉴스) 김미정 기자 = 정부가 기업체용 과정에서 인공지능(AI) 판단을 어디까지 허용할지 시민들과 논의한다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261209135600017"
+      "headline": "2026년 동절기 건설현장 안전보건길잡이",
+      "summary": "2026년 동절기 건설현장 안전보건길잡이",
+      "source": "고용노동부",
+      "url": "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20261100964"
     }
   ],
   "policy": [
+    {
+      "headline": "2026년 원화표시 외국환평형기금 채권(원화외평채) 우수기관 선정",
+      "summary": "2026년 원화표시 외국환평형기금 채권(원화외평채) 우수기관 선정",
+      "source": "기획재정부",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080213"
+    },
     {
       "headline": "[보도참고]아세안+3 거시경제조사기구(AMRO) 2026 한국 연례협의 결과 발표",
       "summary": "[보도참고]아세안+3 거시경제조사기구(AMRO) 2026 한국 연례협의 결과 발표",
       "source": "기획재정부",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080202"
-    },
-    {
-      "headline": "확대 거시경제금융회의 개최",
-      "summary": "확대 거시경제금융회의 개최",
-      "source": "기획재정부",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080200"
     }
   ],
-  "updated_at": "2026년 12월 10일 19:08 기준"
+  "updated_at": "2026년 12월 11일 20:21 기준"
 }
