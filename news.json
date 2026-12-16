@@ -1,101 +1,101 @@
 {
   "finance": [
     {
-      "headline": "'악명 높은 침체 신호' 가동 직전…'무서운 경고' 나왔다 [분석+]",
-      "summary": "'악명 높은 침체 신호' 가동 직전…'무서운 경고' 나왔다 [분석+]",
+      "headline": "\"삼전닉스, 내년 주주환원 400조 가능…전고점 다시 간다\"",
+      "summary": "\"삼전닉스, 내년 주주환원 400조 가능…전고점 다시 간다\"",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121512286"
+      "url": "https://www.hankyung.com/article/202612087525i"
     },
     {
-      "headline": "\"내년 AI 투자비중 유지하되 금융·헬스케어주로 분산을\"",
-      "summary": "\"내년 AI 투자비중 유지하되 금융·헬스케어주로 분산을\"",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121519351"
+      "headline": "금융위, '횡령 미반영' 대우산업개발 전 회장 등에 과징금 13억",
+      "summary": "(서울=연합뉴스) 강류나 기자 = 금융위원회는 16일 횡령 사실을 재무제표에 반영하지 않아 회계처리 기준을 위반한 대우산업개발 전 회장 등 3명...",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261216170400002"
     }
   ],
   "securities": [
     {
-      "headline": "'비상경영' 대동, 서울사무소·임직원용 사택 매각 추진",
-      "summary": "(서울=연합뉴스) 구정모 기자 = 실적 부진과 재무 부담으로 비상경영 체제에 돌입한 농기계 업체 대동[000490]이 유동성을 확보하기 위해 서...",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261215181600030"
+      "headline": "아슬아슬 코스피…올 상승분 모두 반납한 나스닥",
+      "summary": "아슬아슬 코스피…올 상승분 모두 반납한 나스닥",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121646121"
     },
     {
-      "headline": "[연합뉴스 이 시각 헤드라인] - 18:00",
-      "summary": "■ 코스피, 2.4% 내린 5,010 마감…간신히 '5천피' 사수",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261215166000011"
+      "headline": "한국피아이엠 \"주당 2주 무상증자…내년 1월29일 신주 상장\"",
+      "summary": "한국피아이엠 \"주당 2주 무상증자…내년 1월29일 신주 상장\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/2026121642496"
     }
   ],
   "realestate": [
     {
-      "headline": "\"서울은 절대 못 떠나\"…아파트 대신 '이곳' 사는 2030 [시장톡]",
-      "summary": "\"서울은 절대 못 떠나\"…아파트 대신 '이곳' 사는 2030 [시장톡]",
+      "headline": "\"재초환 폐지하라\"…조합장들 한겨울 삭발까지",
+      "summary": "\"재초환 폐지하라\"…조합장들 한겨울 삭발까지",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121489726"
+      "url": "https://www.hankyung.com/article/2026121645081"
     },
     {
-      "headline": "서초 롯데캐슬 아트팰리스 1순위 청약 경쟁률 24.5대 1",
-      "summary": "(서울=연합뉴스) 임기창 기자 = 서울 강남권에 공급되는 분양가상한제 적용 아파트 '서초 롯데캐슬 아트팰리스'(이하 아트팰리스)가 1순위 청약에...",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261215183000003"
+      "headline": "재건축 조합장들 청와대 앞마당서 삭발까지 한 까닭은",
+      "summary": "재건축 조합장들 청와대 앞마당서 삭발까지 한 까닭은",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612164364i"
     }
   ],
   "global": [
     {
-      "headline": "EU 전기차 보조금, 공장없는 日은 배제",
-      "summary": "EU 전기차 보조금, 공장없는 日은 배제",
+      "headline": "금값·은값 다 떨어지는데…전 세계 돈 몰리는 '자산 피난처'",
+      "summary": "금값·은값 다 떨어지는데…전 세계 돈 몰리는 '자산 피난처'",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121518761"
+      "url": "https://www.hankyung.com/article/2026121646021"
     },
     {
-      "headline": "HD현대일렉트릭, 5천919억 투자해 글로벌 전력 인프라 수요 대응",
-      "summary": "(서울=연합뉴스) 임성호 기자 = HD현대일렉트릭이 글로벌 인공지능(AI) 데이터센터 확대 등에 따른 전력 인프라 수요 폭증에 대응해 6천억원 ...",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261215160100003"
+      "headline": "송미령 농식품부 장관 \"2030년 K푸드 미국 수출 30억달러 달성\"",
+      "summary": "송미령 농식품부 장관 \"2030년 K푸드 미국 수출 30억달러 달성\"",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612164397i"
     }
   ],
   "rates": [
     {
-      "headline": "금통위원들 \"AI 불확실성·내수 고려해 추가 인상 속도 정해야\"",
-      "summary": "(서울=연합뉴스) 채새롬 기자 = 한국은행 금융통화위원들은 지난달 26일 기준금리를 인상하면서도 향후 추가 인상 시기와 속도는 인공지능(AI) ...",
+      "headline": "증시 반등에 국고채 금리 혼조…3년물 8개월만 최저(종합)",
+      "summary": "(서울=연합뉴스) 고은지 기자 = 코스피가 하락 출발 후 장중 반등하면서 16일 국고채 금리는 혼조세를 나타냈다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261215161400002"
+      "url": "https://www.yna.co.kr/view/AKR20261216153051008"
     },
     {
-      "headline": "코스피, 장 초반 5000선 사수 안간힘…AI 불안·금리인상 여파",
-      "summary": "코스피, 장 초반 5000선 사수 안간힘…AI 불안·금리인상 여파",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121500606"
+      "headline": "국고채 금리 혼조세…3년물 연 3.475%",
+      "summary": "(서울=연합뉴스) 16일 국고채 금리가 혼조세를 보였다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261216153000008"
     }
   ],
   "employment": [
     {
-      "headline": "울주군, 4060 중장년통계 분석…재취업·노후준비 맞춤형 정책",
-      "summary": "(울산=연합뉴스) 장영은 기자 = 울산 울주군은 15일 2026년 울주군 중장년통계 결과설명회를 열었다.",
+      "headline": "부산상의·영산대, 관광·마이스 청년취업 활성화 협력",
+      "summary": "(부산=연합뉴스) 오수희 기자 = 부산상공회의소는 16일 오후 상의에서 영산대학교와 문화·관광 및 마이스(MICE) 분야 청년 취업 활성화를 위...",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261215068400057"
+      "url": "https://www.yna.co.kr/view/AKR20261216115200051"
     },
     {
-      "headline": "2026년 동절기 건설현장 안전보건길잡이",
-      "summary": "2026년 동절기 건설현장 안전보건길잡이",
-      "source": "고용노동부",
-      "url": "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20261100964"
+      "headline": "[게시판] 노인인력개발원-산림복지진흥원 노인일자리 확대 협력",
+      "summary": "▲ 한국노인인력개발원은 16일 한국산림복지진흥원과 산림복지 분야 노인일자리 창출을 위한 업무협약을 맺었다고 밝혔다. 양 기관은 현재 전국 9개 ...",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261216130600530"
     }
   ],
   "policy": [
     {
-      "headline": "수출 1조불 달성 성과 확산을 위한 수출 플러스 간담회 개최",
-      "summary": "수출 1조불 달성 성과 확산을 위한 수출 플러스 간담회 개최",
+      "headline": "제14차 관계부처 합동 일자리전담반(TF) 개최",
+      "summary": "제14차 관계부처 합동 일자리전담반(TF) 개최",
       "source": "기획재정부",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080238"
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080241"
     },
     {
-      "headline": "선진시장 수준의 주식투자 환경 조성 추진 - 제4차 글로벌 핵심 투자자 협의체 개최 -",
-      "summary": "선진시장 수준의 주식투자 환경 조성 추진 - 제4차 글로벌 핵심 투자자 협의체 개최 -",
+      "headline": "[보도참고] '26.11월 고용동향 및 평가",
+      "summary": "[보도참고] '26.11월 고용동향 및 평가",
       "source": "기획재정부",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080223"
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080242"
     }
   ],
-  "updated_at": "2026년 12월 16일 00:54 기준"
+  "updated_at": "2026년 12월 16일 18:41 기준"
 }
