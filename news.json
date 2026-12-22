@@ -1,30 +1,30 @@
 {
   "finance": [
     {
-      "headline": "[경제스냅] 한은, 금융산업 기여 기관 5곳·개인 177명 포상",
-      "summary": "▲ 신현송 한국은행 총재는 21일 우리나라 금융산업의 발전과 한은의 원활한 업무수행에 기여한 기관 5곳과 개인 177명에게 포상했다. 기관 포상...",
+      "headline": "[경제스냅] NH농협은행, 연 2.0% 파킹통장 'NH머니플러스박스' 출시",
+      "summary": "▲ NH농협은행은 단기 여유자금을 만기 부담 없이 보관하고 편리하게 관리할 수 있는 파킹통장 'NH머니플러스박스'를 21일 출시했다고 22일 밝...",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221030100002"
+      "url": "https://www.yna.co.kr/view/AKR20261222059100002"
     },
     {
-      "headline": "반도체 하락에 베팅한 초고수들…인버스 사고, 삼전 팔아",
-      "summary": "반도체 하락에 베팅한 초고수들…인버스 사고, 삼전 팔아",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/202612211807i"
+      "headline": "KB금융, 오픈AI와 그룹 AI 전환·보안 강화 협력 논의",
+      "summary": "(서울=연합뉴스) 채새롬 기자 = KB금융그룹은 18일 서울 여의도 KB국민은행 신관에서 오픈AI와 그룹 차원의 AI 전환(AX)을 가속화하고,...",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261222044400002"
     }
   ],
   "securities": [
     {
-      "headline": "삼전닉스 팔 때 됐다고?…증권가가 '2028년' 주목한 이유 [분석+]",
-      "summary": "삼전닉스 팔 때 됐다고?…증권가가 '2028년' 주목한 이유 [분석+]",
+      "headline": "[오전시황] 반도체 투심 악화에 출렁이는 코스피...전날보다 1.7% 빠졌다",
+      "summary": "[오전시황] 반도체 투심 악화에 출렁이는 코스피...전날보다 1.7% 빠졌다",
       "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121893046"
+      "url": "https://www.hankyung.com/article/202612225109i"
     },
     {
-      "headline": "휴가 첫날 숨진 육군 병장…불법 채권추심 피해 정황에 경찰 수사",
-      "summary": "(상주=연합뉴스) 김선형 기자 = 휴가 첫날 숨진 채 발견된 20대 육군 병사가 불법 채권추심에 시달린 정황이 드러나 경찰이 수사에 나섰다.",
-      "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221034100053"
+      "headline": "AI 거품 경고하는 채권시장…오라클·스페이스X 회사채 위험 프리미엄 두 배로",
+      "summary": "AI 거품 경고하는 채권시장…오라클·스페이스X 회사채 위험 프리미엄 두 배로",
+      "source": "한국경제",
+      "url": "https://www.hankyung.com/article/202612224939i"
     }
   ],
   "realestate": [
@@ -35,67 +35,67 @@
       "url": "https://www.hankyung.com/article/202612188211i"
     },
     {
-      "headline": "건설사들이 집을 안 짓는다…3년 뒤 서울 아파트 '경고등' [얼어붙은 공사판 下]",
-      "summary": "건설사들이 집을 안 짓는다…3년 뒤 서울 아파트 '경고등' [얼어붙은 공사판 下]",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026121891066"
+      "headline": "[머니톡스] 서민주거 강조한 주거안정플랜…연착륙 조건은",
+      "summary": "(서울=연합뉴스) 윤선희 기자 = ＃ 서울 아파트 가격이 약세로 전환하고 강남3구의 가격 하락폭이 커지고 있다. 이재명 정부가 다주택자 세제 개...",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261221164000546"
     }
   ],
   "global": [
     {
-      "headline": "시대별 TV 혁신사례…삼성전자, '더 퍼스트 룩 2027' 예고영상",
-      "summary": "(서울=연합뉴스) 송정은 기자 = 삼성전자는 다음 달 4일(현지 시각) 미국 라스베이거스에서 개최하는 '더 퍼스트 룩(The First Look...",
+      "headline": "통상본부장, USTR 대표 만나 15% 관세합의 유지 요청",
+      "summary": "(서울=연합뉴스) 장보인 기자 = 박정성 산업통상부 통상교섭본부장이 제이미슨 그리어 미국 무역대표부(USTR) 대표와 만나 한미 합의에 따른 관...",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261221020000003"
+      "url": "https://www.yna.co.kr/view/AKR20261222081700003"
     },
     {
-      "headline": "유럽, 내달 러 LNG 수입 차단…한겨울 가스값 더 뛰나",
-      "summary": "유럽, 내달 러 LNG 수입 차단…한겨울 가스값 더 뛰나",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122013141"
+      "headline": "산업부, 지역순회 카라반으로 40억달러 외국인 투자수요 발굴",
+      "summary": "(서울=연합뉴스) 장보인 기자 = 산업통상부는 올해 지역순회형 현장 방문 프로그램인 '외국인 투자유지 현장 카라반'을 통해 총 39억9천만달러의...",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261222050100003"
     }
   ],
   "rates": [
     {
-      "headline": "환율·채권, 원·달러 환율 1350원 찍고 숨고르기",
-      "summary": "환율·채권, 원·달러 환율 1350원 찍고 숨고르기",
-      "source": "한국경제",
-      "url": "https://www.hankyung.com/article/2026122012121"
+      "headline": "국고채 금리 대체로 하락…3년물 장중 연 3.521%",
+      "summary": "(서울=연합뉴스) 22일 국고채 금리가 대체로 하락하고 있다.",
+      "source": "연합뉴스",
+      "url": "https://www.yna.co.kr/view/AKR20261222092900008"
     },
     {
-      "headline": "국고채 강세에 '단기 과열' 경계…단기채·인버스 ETF에 매수세",
-      "summary": "(서울=연합뉴스) 강수지 기자 = 최근 국내 국고채 금리가 빠르게 하락하며 단기 과열 경계감이 커지자, 채권 상장지수펀드(ETF) 시장에서 금리...",
+      "headline": "익산시, 다이로움 할인율 13%로 상향…연 최대 78만원 혜택",
+      "summary": "(익산=연합뉴스) 김진방 기자 = 전북 익산시는 고물가와 소비 위축에 대응해 내년부터 익산사랑상품권 '다이로움' 기본 할인율을 10%에서 13%...",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261219031800008"
+      "url": "https://www.yna.co.kr/view/AKR20261222079700055"
     }
   ],
   "employment": [
     {
-      "headline": "울산시, AI 도입 따른 일자리변화 조사…노동정책 5개년 계획 수립",
-      "summary": "(울산=연합뉴스) 장지현 기자 = 울산시가 인공지능(AI) 도입과 생산공정 자동화, 탄소중립 등 산업환경 변화가 지역 노동시장에 미치는 영향을 ...",
+      "headline": "[2027 경제정책] 11.5조 투입해 239만명 이상 일자리·훈련 지원",
+      "summary": "(세종=연합뉴스) 김수현 기자 = 정부가 내년 11조5천억원을 투입해 239만명 이상에게 일자리와 직업훈련 기회를 제공한다.",
       "source": "연합뉴스",
-      "url": "https://www.yna.co.kr/view/AKR20261220028400057"
+      "url": "https://www.yna.co.kr/view/AKR20261220056400002"
     },
     {
-      "headline": "[지역산업특화고용센터] 해양산업_해양일자리 사용설명서 안내",
-      "summary": "[지역산업특화고용센터] 해양산업_해양일자리 사용설명서 안내",
+      "headline": "2027 제도 개편을 반영한 위험성평가 안내서",
+      "summary": "2027 제도 개편을 반영한 위험성평가 안내서",
       "source": "고용노동부",
-      "url": "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20261200660"
+      "url": "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20261200578"
     }
   ],
   "policy": [
     {
-      "headline": "경제현안간담회 개최",
-      "summary": "경제현안간담회 개최",
+      "headline": "「2027년 경제정책방향」 발표",
+      "summary": "「2027년 경제정책방향」 발표",
       "source": "기획재정부",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080279"
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080312"
     },
     {
-      "headline": "[보도참고] 「제9차 한미전략투자 운영위원회」 개최, 텍사스 가스복합화력발전 프로젝트 2차 투자금 76억불 집행 의결",
-      "summary": "[보도참고] 「제9차 한미전략투자 운영위원회」 개최, 텍사스 가스복합화력발전 프로젝트 2차 투자금 76억불 집행 의결",
+      "headline": "제1회 부총리배 유관기관 합동 AI 경연대회 개최",
+      "summary": "제1회 부총리배 유관기관 합동 AI 경연대회 개최",
       "source": "기획재정부",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080273"
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080300"
     }
   ],
-  "updated_at": "2026년 12월 21일 09:53 기준"
+  "updated_at": "2026년 12월 22일 11:59 기준"
 }
